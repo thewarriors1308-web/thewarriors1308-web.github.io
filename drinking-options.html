@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Drinking Options - Cheo Bo Pastry</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #fff9f5;}
+        .layout { display: flex; min-height: 100vh;}
+        .ad-left, .ad-right {
+            width: 15%;
+            background: #fde0c8;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 32px;
+            color: #784a2b;
+            border-right: 1px solid #fbeee0;
+            border-left: 1px solid #fbeee0;
+            padding: 18px 0;
+        }
+        .ad-right { border-left: none; }
+        .ad-box { background: #fff6ed; border-radius: 12px; box-shadow: 0 2px 10px #f1dcc4; padding: 18px 16px; width: 80%; text-align: center;}
+        .ad-box h3 { margin: 0 0 4px 0; color: #c1905e;}
+        .ad-box img { max-width: 55px; margin-bottom: 9px;}
+        .main-content { width: 70%; display: flex; flex-direction: column; padding: 0 24px;}
+        header { display: flex; align-items: center; padding: 16px 0 0 0;}
+        .logo-link { display: block;}
+        .logo { width: 48px; height: 48px; cursor: pointer;}
+        .site-title { font-size: 1.8em; margin-left: 16px; color: #c1905e;}
+        nav.menu-bar { margin-top: 8px; margin-bottom: 36px; display: flex; gap: 32px; background: #fbeee0; border-radius: 12px; padding: 14px 0; box-shadow: 0 2px 4px #eee;}
+        nav.menu-bar a { text-decoration: none; color: #ba845b; font-weight: bold; font-size: 1.14em; padding: 8px 20px; border-radius: 6px;}
+        nav.menu-bar a:hover { background: #fae0b2; color: #e8ba7f;}
+        .drinking-row {
+            display: flex;
+            justify-content: center;
+            gap: 56px;
+            margin-top: 45px;
+        }
+        .drinking-option {
+            flex: 1 1 0px;
+            background: #fff6ed;
+            border-radius: 22px;
+            text-align: center;
+            box-shadow: 0 2px 18px #ebcbb2;
+            padding: 38px 20px 32px 20px;
+            transition: transform .18s, background .13s;
+            text-decoration: none;
+            color: #b57426;
+            font-size: 1.22em;
+            font-weight: 600;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .drinking-option:hover { background: #fffbe8; transform: translateY(-8px) scale(1.04);}
+        .drinking-photo {
+            width: 220px;
+            height: 170px;
+            max-width: 100%;
+            display: block;
+            margin-bottom: 28px;
+            object-fit: cover;
+            border-radius: 22px;
+            box-shadow: 0 2px 22px #e9d7bb;
+        }
+        @media (max-width: 1200px) { .drinking-row { gap: 24px; } .drinking-photo { width: 160px; height: 116px;} }
+        @media (max-width: 900px)  { .drinking-photo {width: 110px; height: 80px;} .drinking-row {gap: 10px;} .main-content{padding:0 2px;} }
+        @media (max-width: 740px)  { .drinking-row{flex-direction:column;gap:16px;} .drinking-photo {width: 180px;height:110px;} }
+    </style>
+</head>
+<body>
+<div class="layout">
+    <aside class="ad-left">
+        <div class="ad-box">
+            <img src="data:image/svg+xml;utf8,<svg width='55' height='34' xmlns='http://www.w3.org/2000/svg'><path d='M9 27 Q6 14 20 7 Q36 2 50 8 Q56 21 44 28 Q24 35 9 27 Z' fill='%23f9c785' stroke='%23ad6d32' stroke-width='2'/></svg>" alt="Mr. Croissant Cafe">
+            <h3>Mr. Croissant Cafe</h3>
+            <div>Start your evening with smoky BBQ and gelato!<br>
+            <a href="https://mr-croissant.com" style="color:#be844b;">Visit us!</a></div>
+        </div>
+        <div class="ad-box">
+            <img src="data:image/svg+xml;utf8,<svg width='48' height='40' xmlns='http://www.w3.org/2000/svg'><ellipse cx='24' cy='18' rx='18' ry='11' fill='%23fff1e5'/><rect x='10' y='17' width='28' height='16' fill='%23ffc7d1' stroke='%23ad6d32' stroke-width='1.5'/><ellipse cx='24' cy='15' rx='10' ry='7' fill='%23ffe3e3'/></svg>" alt="Sweetie's Cupcake">
+            <h3>Sweetie's Cupcake</h3>
+            <div>Dessert for dinner? Only at Cheo Bo!<br>
+            <a href="https://sweetiescupcake.com" style="color:#be844b;">Order now!</a></div>
+        </div>
+    </aside>
+    <div class="main-content">
+        <header>
+            <a href="index.html" class="logo-link" aria-label="Home">
+                <svg width="48" height="48" viewBox="0 0 60 60" class="logo" xmlns="http://www.w3.org/2000/svg">
+                  <ellipse cx="30" cy="32" rx="16" ry="15" fill="#FFD6DD" stroke="#CC8198" stroke-width="2"/>
+                  <ellipse cx="15" cy="20" rx="5" ry="7" fill="#FFD6DD" stroke="#CC8198" stroke-width="2"/>
+                  <ellipse cx="45" cy="20" rx="5" ry="7" fill="#FFD6DD" stroke="#CC8198" stroke-width="2"/>
+                  <ellipse cx="30" cy="34" rx="8" ry="5" fill="#FFF5F7" stroke="#CC8198" stroke-width="0.7"/>
+                  <ellipse cx="27" cy="34" rx="1.2" ry="2" fill="#CC8198"/>
+                  <ellipse cx="33" cy="34" rx="1.2" ry="2" fill="#CC8198"/>
+                  <ellipse cx="25" cy="29" rx="1.4" ry="1.5" fill="#6D363B"/>
+                  <ellipse cx="35" cy="29" rx="1.4" ry="1.5" fill="#6D363B"/>
+                  <path d="M27 37 Q30 40 33 37" stroke="#CC8198" stroke-width="2" fill="none"/>
+                  <ellipse cx="30" cy="50" rx="10" ry="6" fill="#FFD6DD" stroke="#CC8198" stroke-width="1"/>
+                  <path d="M19 42 Q13 39 18 33" stroke="#CC8198" stroke-width="2" fill="none"/>
+                  <ellipse cx="12.5" cy="38.5" rx="4" ry="2.5" fill="#F4D1A7" stroke="#C1905C" stroke-width="1"/>
+                  <path d="M10 38 Q12.5 42 15 38" stroke="#C1905C" stroke-width="0.5" fill="none"/>
+                  <path d="M12 40 Q12.5 41 13 40" stroke="#C1905C" stroke-width="0.5" fill="none"/>
+                  <path d="M41 42 Q47 39 42 33" stroke="#CC8198" stroke-width="2" fill="none"/>
+                  <ellipse cx="25" cy="32.5" rx="1.4" ry="1" fill="#FFB3C6"/>
+                  <ellipse cx="35" cy="32.5" rx="1.4" ry="1" fill="#FFB3C6"/>
+                </svg>
+            </a>
+            <span class="site-title">Cheo Bo Pastry</span>
+        </header>
+        <nav class="menu-bar">
+            <a href="meal-set.html">Meal Set</a>
+            <a href="drinking-options.html">Drinking Options</a>
+            <a href="desserts-dinner_Version2 (2).html">Desserts</a>
+        </nav>
+        <main>
+            <h2>Drinking Options</h2>
+            <div class="drinking-row">
+                <!-- Fine Wine -->
+                <a href="#" class="drinking-option" title="Fine Wine">
+                  <img class="drinking-photo" src="https://winezone.vn/wp-content/uploads/2024/04/20230801-Home-Banner-mobile.webp" alt="Fine Wine">
+                  Fine Wine
+                </a>
+                <!-- Juice -->
+                <a href="#" class="drinking-option" title="Juice">
+                  <img class="drinking-photo" src="https://laespanolaoliveoil.com/wp-content/uploads/2024/10/5-super-powered-fresh-juice-and-smoothie-recipes.jpg.webp" alt="Juice">
+                  Juice
+                </a>
+            </div>
+            <p style="margin-top:40px;"><a href="dinner.html" style="color:#ba845b;text-decoration:underline">← Back to Dinner Menu</a></p>
+        </main>
+    </div>
+    <aside class="ad-right">
+        <div class="ad-box">
+            <img src="data:image/svg+xml;utf8,<svg width='52' height='34' xmlns='http://www.w3.org/2000/svg'><ellipse cx='26' cy='21' rx='22' ry='10' fill='%23dae3c0'/><rect x='12' y='16' width='28' height='15' fill='%23b3ddb8' stroke='%23587d52' stroke-width='1.5'/><ellipse cx='26' cy='13' rx='9' ry='6' fill='%23e1ffe7'/></svg>" alt="Teacup Green">
+            <h3>Teacup Green</h3>
+            <div>An after-dinner tea and a smile<br>
+            <a href="https://teacupgreen.com" style="color:#47774a;">Sign up!</a></div>
+        </div>
+        <div class="ad-box">
+            <img src="data:image/svg+xml;utf8,<svg width='44' height='40' xmlns='http://www.w3.org/2000/svg'><ellipse cx='22' cy='17' rx='16' ry='9' fill='%23ffe3b0'/><rect x='8' y='15' width='28' height='17' fill='%23ffe2a9' stroke='%23b48c51' stroke-width='1.5'/><ellipse cx='22' cy='13' rx='7' ry='5' fill='%23fff9d6'/></svg>" alt="Baker's Sun">
+            <h3>Baker's Sun</h3>
+            <div>End your day with a treat!<br>
+            <a href="https://bakerssun.com" style="color:#c1905e;">Learn More</a></div>
+        </div>
+    </aside>
+</div>
+</body>
+</html>
